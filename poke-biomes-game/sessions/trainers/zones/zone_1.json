@@ -1,0 +1,49 @@
+{
+  "biome": "forest",
+  "difficulty": "Easy",
+  "zone": "Zone 1",
+  "timestamp": "2025-08-14T23:58:35.815Z",
+  "encounters": [
+    {
+      "pokemon": "Shellos",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Exeggcute",
+      "type": [
+        "Grass",
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Clamperl",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Magmar",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Banette",
+      "type": [
+        "Ghost"
+      ],
+      "level": 43,
+      "shiny": false
+    }
+  ]
+}

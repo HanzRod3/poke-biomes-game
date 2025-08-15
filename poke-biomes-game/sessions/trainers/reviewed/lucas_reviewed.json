@@ -1,0 +1,23 @@
+{
+  "username": "lucas",
+  "progress": {
+    "username": "lucas",
+    "current_zone": "Zone 825",
+    "relocations_remaining": 1,
+    "captured": [],
+    "stats": {
+      "encounters": 0,
+      "misses": 0,
+      "catches": 0
+    }
+  },
+  "zone_data": {
+    "biome": "city",
+    "difficulty": "Medium",
+    "zone": "Zone 825",
+    "timestamp": "2025-08-15T02:04:03.683Z",
+    "encounters": []
+  },
+  "submitted_at": "2025-08-15T02:05:19.010Z",
+  "status": "awaiting_clerk_review"
+}

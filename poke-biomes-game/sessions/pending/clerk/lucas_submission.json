@@ -1,0 +1,23 @@
+{
+  "username": "lucas",
+  "progress": {
+    "username": "lucas",
+    "current_zone": "Zone 495",
+    "captured": [],
+    "stats": {
+      "encounters": 0,
+      "misses": 0,
+      "catches": 0
+    },
+    "relocations_remaining": null
+  },
+  "zone_data": {
+    "biome": "forest",
+    "difficulty": "Easy",
+    "zone": "Zone 495",
+    "timestamp": "2025-08-15T03:56:13.389Z",
+    "encounters": []
+  },
+  "submitted_at": "2025-08-15T04:00:12.185Z",
+  "status": "awaiting_clerk_review"
+}

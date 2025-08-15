@@ -1,0 +1,176 @@
+{
+  "biome": "victory_road",
+  "difficulty": "Extra Hard",
+  "pokemon_pool": [
+    {
+      "pokemon": "Seviper",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Articuno",
+      "type": [
+        "Ice",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Feraligatr",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Azumarill",
+      "type": [
+        "Water",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Pichu",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Typhlosion",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ampharos",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Togepi",
+      "type": [
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lapras",
+      "type": [
+        "Water",
+        "Ice"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Igglybuff",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Jolteon",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Omanyte",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Moltres",
+      "type": [
+        "Fire",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kingdra",
+      "type": [
+        "Water",
+        "Dragon"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Delibird",
+      "type": [
+        "Ice",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Dratini",
+      "type": [
+        "Dragon"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Shuckle",
+      "type": [
+        "Bug",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Piloswine",
+      "type": [
+        "Ice",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mewtwo",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Teddiursa",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    }
+  ]
+}

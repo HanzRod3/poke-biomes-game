@@ -1,0 +1,49 @@
+{
+  "biome": "forest",
+  "difficulty": "Easy",
+  "zone": "Zone 769",
+  "timestamp": "2025-08-15T04:55:16.667Z",
+  "encounters": [
+    {
+      "pokemon": "Banette",
+      "type": [
+        "Ghost"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Burmy",
+      "type": [
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Exeggcute",
+      "type": [
+        "Grass",
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shellos",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Vulpix",
+      "type": [
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    }
+  ]
+}

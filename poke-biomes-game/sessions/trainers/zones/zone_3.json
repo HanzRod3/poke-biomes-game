@@ -1,0 +1,50 @@
+{
+  "biome": "forest",
+  "difficulty": "Easy",
+  "zone": "Zone 3",
+  "timestamp": "2025-08-15T04:49:13.002Z",
+  "encounters": [
+    {
+      "pokemon": "Magmar",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Burmy",
+      "type": [
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Poochyena",
+      "type": [
+        "Dark"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Anorith",
+      "type": [
+        "Rock",
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lotad",
+      "type": [
+        "Water",
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    }
+  ]
+}

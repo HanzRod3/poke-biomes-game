@@ -1,0 +1,50 @@
+{
+  "biome": "mountains",
+  "difficulty": "Hard",
+  "zone": "Zone 2",
+  "timestamp": "2025-08-14T23:58:35.864Z",
+  "encounters": [
+    {
+      "pokemon": "Aggron",
+      "type": [
+        "Steel",
+        "Rock"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Gorebyss",
+      "type": [
+        "Water"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kricketot",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Charizard",
+      "type": [
+        "Fire",
+        "Flying"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Feraligatr",
+      "type": [
+        "Water"
+      ],
+      "level": 60,
+      "shiny": false
+    }
+  ]
+}

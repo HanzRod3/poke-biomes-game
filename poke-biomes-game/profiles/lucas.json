@@ -1,0 +1,72 @@
+{
+  "username": "lucas",
+  "total_encounters": 8,
+  "total_catches": 5,
+  "total_misses": 3,
+  "badges": [
+    "Badge 1"
+  ],
+  "type_counts": {
+    "Water": 2,
+    "Fire": 2,
+    "Normal": 1
+  },
+  "pokedex": [
+    {
+      "id": 133,
+      "name": "Eevee",
+      "level": 20,
+      "types": [
+        "Normal"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Squirtle",
+      "level": 20,
+      "types": [
+        "Water"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Charmander",
+      "level": 20,
+      "types": [
+        "Fire"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "zone": "Zone 825",
+      "biome": "city",
+      "stats": {
+        "encounters": 3,
+        "catches": 2,
+        "misses": 1
+      },
+      "captured": [
+        {
+          "id": 4,
+          "name": "Charmander",
+          "level": 20,
+          "types": [
+            "Fire"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Squirtle",
+          "level": 20,
+          "types": [
+            "Water"
+          ]
+        }
+      ],
+      "reviewed_by": "Guild Leader",
+      "reviewed_at": "2025-08-15T03:37:01.441Z"
+    }
+  ],
+  "last_updated": "2025-08-15T03:37:01.441Z"
+}

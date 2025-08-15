@@ -1,0 +1,49 @@
+{
+  "biome": "forest",
+  "difficulty": "Easy",
+  "zone": "Zone 425",
+  "timestamp": "2025-08-15T05:09:59.274Z",
+  "encounters": [
+    {
+      "pokemon": "Poochyena",
+      "type": [
+        "Dark"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Magmar",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Starly",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Clamperl",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Burmy",
+      "type": [
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    }
+  ]
+}

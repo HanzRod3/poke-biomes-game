@@ -1,0 +1,173 @@
+{
+  "biome": "forest",
+  "difficulty": "Easy",
+  "pokemon_pool": [
+    {
+      "pokemon": "Poochyena",
+      "type": [
+        "Dark"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lotad",
+      "type": [
+        "Water",
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Clamperl",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shellos",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Buneary",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Burmy",
+      "type": [
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Anorith",
+      "type": [
+        "Rock",
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Vulpix",
+      "type": [
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Exeggcute",
+      "type": [
+        "Grass",
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Starly",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ekans",
+      "type": [
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Bulbasaur",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Donphan",
+      "type": [
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Fearow",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Magmar",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Banette",
+      "type": [
+        "Ghost"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Hypno",
+      "type": [
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Feebas",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Azurill",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bonsly",
+      "type": [
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": false
+    }
+  ]
+}

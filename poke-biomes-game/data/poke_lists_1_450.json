@@ -1,0 +1,7435 @@
+{
+  "first_stage": [
+    {
+      "pokemon": "Bulbasaur",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Charmander",
+      "type": [
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Squirtle",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Caterpie",
+      "type": [
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Weedle",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Pidgey",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Rattata",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Spearow",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ekans",
+      "type": [
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sandshrew",
+      "type": [
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Nidoran-F",
+      "type": [
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Nidoran-M",
+      "type": [
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Vulpix",
+      "type": [
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Zubat",
+      "type": [
+        "Poison",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Paras",
+      "type": [
+        "Bug",
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Venonat",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Diglett",
+      "type": [
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Meowth",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Psyduck",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mankey",
+      "type": [
+        "Fighting"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Growlithe",
+      "type": [
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Abra",
+      "type": [
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Machop",
+      "type": [
+        "Fighting"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Bellsprout",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Tentacool",
+      "type": [
+        "Water",
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Geodude",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ponyta",
+      "type": [
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Slowpoke",
+      "type": [
+        "Water",
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Magnemite",
+      "type": [
+        "Electric",
+        "Steel"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Farfetchd",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Doduo",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Seel",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Grimer",
+      "type": [
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shellder",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Gastly",
+      "type": [
+        "Ghost",
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Onix",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Drowzee",
+      "type": [
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Krabby",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Voltorb",
+      "type": [
+        "Electric"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Exeggcute",
+      "type": [
+        "Grass",
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Cubone",
+      "type": [
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lickitung",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Koffing",
+      "type": [
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Rhyhorn",
+      "type": [
+        "Ground",
+        "Rock"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Tangela",
+      "type": [
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Horsea",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Goldeen",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Staryu",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Scyther",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Magikarp",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Porygon",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Omanyte",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kabuto",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Dratini",
+      "type": [
+        "Dragon"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Chikorita",
+      "type": [
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Cyndaquil",
+      "type": [
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Totodile",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sentret",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Hoothoot",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ledyba",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Spinarak",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Chinchou",
+      "type": [
+        "Water",
+        "Electric"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Togetic",
+      "type": [
+        "Fairy",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Natu",
+      "type": [
+        "Psychic",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mareep",
+      "type": [
+        "Electric"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Hoppip",
+      "type": [
+        "Grass",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Aipom",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sunkern",
+      "type": [
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Yanma",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Wooper",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Murkrow",
+      "type": [
+        "Dark",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Misdreavus",
+      "type": [
+        "Ghost"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Girafarig",
+      "type": [
+        "Normal",
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Pineco",
+      "type": [
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Dunsparce",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Gligar",
+      "type": [
+        "Ground",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Snubbull",
+      "type": [
+        "Fairy"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Qwilfish",
+      "type": [
+        "Water",
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sneasel",
+      "type": [
+        "Dark",
+        "Ice"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Teddiursa",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Slugma",
+      "type": [
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Swinub",
+      "type": [
+        "Ice",
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Corsola",
+      "type": [
+        "Water",
+        "Rock"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Remoraid",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Houndour",
+      "type": [
+        "Dark",
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Phanpy",
+      "type": [
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Stantler",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Larvitar",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Treecko",
+      "type": [
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Torchic",
+      "type": [
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mudkip",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Poochyena",
+      "type": [
+        "Dark"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Zigzagoon",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lotad",
+      "type": [
+        "Water",
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Seedot",
+      "type": [
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Taillow",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Wingull",
+      "type": [
+        "Water",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Surskit",
+      "type": [
+        "Bug",
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shroomish",
+      "type": [
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Slakoth",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Nincada",
+      "type": [
+        "Bug",
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Whismur",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Makuhita",
+      "type": [
+        "Fighting"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Nosepass",
+      "type": [
+        "Rock"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Skitty",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Aron",
+      "type": [
+        "Steel",
+        "Rock"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Meditite",
+      "type": [
+        "Fighting",
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Electrike",
+      "type": [
+        "Electric"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Gulpin",
+      "type": [
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Carvanha",
+      "type": [
+        "Water",
+        "Dark"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Wailmer",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Numel",
+      "type": [
+        "Fire",
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Spoink",
+      "type": [
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Trapinch",
+      "type": [
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Cacnea",
+      "type": [
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Swablu",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Barboach",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Corphish",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Baltoy",
+      "type": [
+        "Ground",
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lileep",
+      "type": [
+        "Rock",
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Anorith",
+      "type": [
+        "Rock",
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Feebas",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shuppet",
+      "type": [
+        "Ghost"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Duskull",
+      "type": [
+        "Ghost"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Snorunt",
+      "type": [
+        "Ice"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Spheal",
+      "type": [
+        "Ice",
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Clamperl",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Bagon",
+      "type": [
+        "Dragon"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Beldum",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Turtwig",
+      "type": [
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Chimchar",
+      "type": [
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Piplup",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Starly",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Bidoof",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kricketot",
+      "type": [
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shinx",
+      "type": [
+        "Electric"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Cranidos",
+      "type": [
+        "Rock"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shieldon",
+      "type": [
+        "Rock",
+        "Steel"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Burmy",
+      "type": [
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Combee",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Buizel",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Cherubi",
+      "type": [
+        "Grass"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shellos",
+      "type": [
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Drifloon",
+      "type": [
+        "Ghost",
+        "Flying"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Buneary",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Glameow",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Stunky",
+      "type": [
+        "Poison",
+        "Dark"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Bronzor",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Gible",
+      "type": [
+        "Dragon",
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Hippopotas",
+      "type": [
+        "Ground"
+      ],
+      "level": 22,
+      "shiny": false
+    }
+  ],
+  "second_stage": [
+    {
+      "pokemon": "Ivysaur",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Charmeleon",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Wartortle",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Metapod",
+      "type": [
+        "Bug"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kakuna",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Pidgeotto",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Raticate",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Fearow",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Arbok",
+      "type": [
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Pikachu",
+      "type": [
+        "Electric"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sandslash",
+      "type": [
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Nidorina",
+      "type": [
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Nidorino",
+      "type": [
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Clefairy",
+      "type": [
+        "Fairy"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ninetales",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Jigglypuff",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Golbat",
+      "type": [
+        "Poison",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Parasect",
+      "type": [
+        "Bug",
+        "Grass"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Venomoth",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Dugtrio",
+      "type": [
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Persian",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Golduck",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Primeape",
+      "type": [
+        "Fighting"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Arcanine",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kadabra",
+      "type": [
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Machoke",
+      "type": [
+        "Fighting"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Weepinbell",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Tentacruel",
+      "type": [
+        "Water",
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Graveler",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Rapidash",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Slowbro",
+      "type": [
+        "Water",
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Magneton",
+      "type": [
+        "Electric",
+        "Steel"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Dodrio",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Dewgong",
+      "type": [
+        "Water",
+        "Ice"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Muk",
+      "type": [
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Cloyster",
+      "type": [
+        "Water",
+        "Ice"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Haunter",
+      "type": [
+        "Ghost",
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Hypno",
+      "type": [
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kingler",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Electrode",
+      "type": [
+        "Electric"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Exeggutor",
+      "type": [
+        "Grass",
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Marowak",
+      "type": [
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Weezing",
+      "type": [
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Rhydon",
+      "type": [
+        "Ground",
+        "Rock"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Chansey",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Seadra",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Seaking",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Starmie",
+      "type": [
+        "Water",
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mr-Mime",
+      "type": [
+        "Psychic",
+        "Fairy"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Jynx",
+      "type": [
+        "Ice",
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Electabuzz",
+      "type": [
+        "Electric"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Magmar",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Gyarados",
+      "type": [
+        "Water",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Omastar",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kabutops",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Snorlax",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Dragonair",
+      "type": [
+        "Dragon"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Bayleef",
+      "type": [
+        "Grass"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Quilava",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Croconaw",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Furret",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Noctowl",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ledian",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ariados",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lanturn",
+      "type": [
+        "Water",
+        "Electric"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Xatu",
+      "type": [
+        "Psychic",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Flaaffy",
+      "type": [
+        "Electric"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Marill",
+      "type": [
+        "Water",
+        "Fairy"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sudowoodo",
+      "type": [
+        "Rock"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Skiploom",
+      "type": [
+        "Grass",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sunflora",
+      "type": [
+        "Grass"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Quagsire",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Wobbuffet",
+      "type": [
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Forretress",
+      "type": [
+        "Bug",
+        "Steel"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Steelix",
+      "type": [
+        "Steel",
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Granbull",
+      "type": [
+        "Fairy"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Scizor",
+      "type": [
+        "Bug",
+        "Steel"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ursaring",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Magcargo",
+      "type": [
+        "Fire",
+        "Rock"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Piloswine",
+      "type": [
+        "Ice",
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Octillery",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mantine",
+      "type": [
+        "Water",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Houndoom",
+      "type": [
+        "Dark",
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Donphan",
+      "type": [
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Porygon2",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Pupitar",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Grovyle",
+      "type": [
+        "Grass"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Combusken",
+      "type": [
+        "Fire",
+        "Fighting"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Marshtomp",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mightyena",
+      "type": [
+        "Dark"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Linoone",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lombre",
+      "type": [
+        "Water",
+        "Grass"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Nuzleaf",
+      "type": [
+        "Grass",
+        "Dark"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Swellow",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Pelipper",
+      "type": [
+        "Water",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Masquerain",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Breloom",
+      "type": [
+        "Grass",
+        "Fighting"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Vigoroth",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ninjask",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Loudred",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Hariyama",
+      "type": [
+        "Fighting"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Delcatty",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lairon",
+      "type": [
+        "Steel",
+        "Rock"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Medicham",
+      "type": [
+        "Fighting",
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Manectric",
+      "type": [
+        "Electric"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Roselia",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Swalot",
+      "type": [
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sharpedo",
+      "type": [
+        "Water",
+        "Dark"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Wailord",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Camerupt",
+      "type": [
+        "Fire",
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Grumpig",
+      "type": [
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Vibrava",
+      "type": [
+        "Ground",
+        "Dragon"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Cacturne",
+      "type": [
+        "Grass",
+        "Dark"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Altaria",
+      "type": [
+        "Dragon",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Whiscash",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Crawdaunt",
+      "type": [
+        "Water",
+        "Dark"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Claydol",
+      "type": [
+        "Ground",
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Cradily",
+      "type": [
+        "Rock",
+        "Grass"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Armaldo",
+      "type": [
+        "Rock",
+        "Bug"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Milotic",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Banette",
+      "type": [
+        "Ghost"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Dusclops",
+      "type": [
+        "Ghost"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Chimecho",
+      "type": [
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Glalie",
+      "type": [
+        "Ice"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sealeo",
+      "type": [
+        "Ice",
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Huntail",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shelgon",
+      "type": [
+        "Dragon"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Metang",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Grotle",
+      "type": [
+        "Grass"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Monferno",
+      "type": [
+        "Fire",
+        "Fighting"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Prinplup",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Staravia",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Bibarel",
+      "type": [
+        "Normal",
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kricketune",
+      "type": [
+        "Bug"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Luxio",
+      "type": [
+        "Electric"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Roserade",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Rampardos",
+      "type": [
+        "Rock"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Bastiodon",
+      "type": [
+        "Rock",
+        "Steel"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Vespiquen",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Floatzel",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Cherrim",
+      "type": [
+        "Grass"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Gastrodon",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ambipom",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Drifblim",
+      "type": [
+        "Ghost",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lopunny",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mismagius",
+      "type": [
+        "Ghost"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Honchkrow",
+      "type": [
+        "Dark",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Purugly",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Skuntank",
+      "type": [
+        "Poison",
+        "Dark"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Bronzong",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Gabite",
+      "type": [
+        "Dragon",
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Hippowdon",
+      "type": [
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    }
+  ],
+  "third_stage": [
+    {
+      "pokemon": "Venusaur",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Charizard",
+      "type": [
+        "Fire",
+        "Flying"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Blastoise",
+      "type": [
+        "Water"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Butterfree",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Beedrill",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Pidgeot",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Raichu",
+      "type": [
+        "Electric"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Nidoqueen",
+      "type": [
+        "Poison",
+        "Ground"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Nidoking",
+      "type": [
+        "Poison",
+        "Ground"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Clefable",
+      "type": [
+        "Fairy"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Wigglytuff",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Alakazam",
+      "type": [
+        "Psychic"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Machamp",
+      "type": [
+        "Fighting"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Victreebel",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Golem",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Gengar",
+      "type": [
+        "Ghost",
+        "Poison"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Dragonite",
+      "type": [
+        "Dragon",
+        "Flying"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Meganium",
+      "type": [
+        "Grass"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Typhlosion",
+      "type": [
+        "Fire"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Feraligatr",
+      "type": [
+        "Water"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Crobat",
+      "type": [
+        "Poison",
+        "Flying"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ampharos",
+      "type": [
+        "Electric"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Azumarill",
+      "type": [
+        "Water",
+        "Fairy"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Jumpluff",
+      "type": [
+        "Grass",
+        "Flying"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Slowking",
+      "type": [
+        "Water",
+        "Psychic"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kingdra",
+      "type": [
+        "Water",
+        "Dragon"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Hitmontop",
+      "type": [
+        "Fighting"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Blissey",
+      "type": [
+        "Normal"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Tyranitar",
+      "type": [
+        "Rock",
+        "Dark"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sceptile",
+      "type": [
+        "Grass"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Blaziken",
+      "type": [
+        "Fire",
+        "Fighting"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Swampert",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ludicolo",
+      "type": [
+        "Water",
+        "Grass"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shiftry",
+      "type": [
+        "Grass",
+        "Dark"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Slaking",
+      "type": [
+        "Normal"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shedinja",
+      "type": [
+        "Bug",
+        "Ghost"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Exploud",
+      "type": [
+        "Normal"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Aggron",
+      "type": [
+        "Steel",
+        "Rock"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Flygon",
+      "type": [
+        "Ground",
+        "Dragon"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Walrein",
+      "type": [
+        "Ice",
+        "Water"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Gorebyss",
+      "type": [
+        "Water"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Salamence",
+      "type": [
+        "Dragon",
+        "Flying"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Metagross",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Torterra",
+      "type": [
+        "Grass",
+        "Ground"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Infernape",
+      "type": [
+        "Fire",
+        "Fighting"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Empoleon",
+      "type": [
+        "Water",
+        "Steel"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Staraptor",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Luxray",
+      "type": [
+        "Electric"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Wormadam-Plant",
+      "type": [
+        "Bug",
+        "Grass"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mothim",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Garchomp",
+      "type": [
+        "Dragon",
+        "Ground"
+      ],
+      "level": 60,
+      "shiny": false
+    }
+  ],
+  "last_stage": [
+    {
+      "pokemon": "Bulbasaur",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ivysaur",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Venusaur",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Charmander",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Charmeleon",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Charizard",
+      "type": [
+        "Fire",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Squirtle",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Wartortle",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Blastoise",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Caterpie",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Metapod",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Butterfree",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Weedle",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kakuna",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Beedrill",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Pidgey",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Pidgeotto",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Pidgeot",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Rattata",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Raticate",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Spearow",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Fearow",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ekans",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Arbok",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Pikachu",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Raichu",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Sandshrew",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Sandslash",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Nidoran-F",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Nidorina",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Nidoqueen",
+      "type": [
+        "Poison",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Nidoran-M",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Nidorino",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Nidoking",
+      "type": [
+        "Poison",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Clefairy",
+      "type": [
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Clefable",
+      "type": [
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Vulpix",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ninetales",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Jigglypuff",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Wigglytuff",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Zubat",
+      "type": [
+        "Poison",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Golbat",
+      "type": [
+        "Poison",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Oddish",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gloom",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Vileplume",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Paras",
+      "type": [
+        "Bug",
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Parasect",
+      "type": [
+        "Bug",
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Venonat",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Venomoth",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Diglett",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Dugtrio",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Meowth",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Persian",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Psyduck",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Golduck",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mankey",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Primeape",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Growlithe",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Arcanine",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Poliwag",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Poliwhirl",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Poliwrath",
+      "type": [
+        "Water",
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Abra",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kadabra",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Alakazam",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Machop",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Machoke",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Machamp",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bellsprout",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Weepinbell",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Victreebel",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Tentacool",
+      "type": [
+        "Water",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Tentacruel",
+      "type": [
+        "Water",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Geodude",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Graveler",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Golem",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ponyta",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Rapidash",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Slowpoke",
+      "type": [
+        "Water",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Slowbro",
+      "type": [
+        "Water",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Magnemite",
+      "type": [
+        "Electric",
+        "Steel"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Magneton",
+      "type": [
+        "Electric",
+        "Steel"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Farfetchd",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Doduo",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Dodrio",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Seel",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Dewgong",
+      "type": [
+        "Water",
+        "Ice"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Grimer",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Muk",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Shellder",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Cloyster",
+      "type": [
+        "Water",
+        "Ice"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gastly",
+      "type": [
+        "Ghost",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Haunter",
+      "type": [
+        "Ghost",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gengar",
+      "type": [
+        "Ghost",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Onix",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Drowzee",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Hypno",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Krabby",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kingler",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Voltorb",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Electrode",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Exeggcute",
+      "type": [
+        "Grass",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Exeggutor",
+      "type": [
+        "Grass",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Cubone",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Marowak",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Hitmonlee",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Hitmonchan",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lickitung",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Koffing",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Weezing",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Rhyhorn",
+      "type": [
+        "Ground",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Rhydon",
+      "type": [
+        "Ground",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Chansey",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Tangela",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kangaskhan",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kangaskhan",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Horsea",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Seadra",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Goldeen",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Seaking",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Staryu",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Starmie",
+      "type": [
+        "Water",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mr-Mime",
+      "type": [
+        "Psychic",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Scyther",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Jynx",
+      "type": [
+        "Ice",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Electabuzz",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Magmar",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Pinsir",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Pinsir",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Tauros",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Tauros",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Magikarp",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gyarados",
+      "type": [
+        "Water",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lapras",
+      "type": [
+        "Water",
+        "Ice"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lapras",
+      "type": [
+        "Water",
+        "Ice"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ditto",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ditto",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Eevee",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Vaporeon",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Jolteon",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Flareon",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Porygon",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Omanyte",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Omastar",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kabuto",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kabutops",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Aerodactyl",
+      "type": [
+        "Rock",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Aerodactyl",
+      "type": [
+        "Rock",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Snorlax",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Articuno",
+      "type": [
+        "Ice",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Articuno",
+      "type": [
+        "Ice",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Zapdos",
+      "type": [
+        "Electric",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Zapdos",
+      "type": [
+        "Electric",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Moltres",
+      "type": [
+        "Fire",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Moltres",
+      "type": [
+        "Fire",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Dratini",
+      "type": [
+        "Dragon"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Dragonair",
+      "type": [
+        "Dragon"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Dragonite",
+      "type": [
+        "Dragon",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mewtwo",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mewtwo",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mew",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mew",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Chikorita",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bayleef",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Meganium",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Cyndaquil",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Quilava",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Typhlosion",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Totodile",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Croconaw",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Feraligatr",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Sentret",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Furret",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Hoothoot",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Noctowl",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ledyba",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ledian",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Spinarak",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ariados",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Crobat",
+      "type": [
+        "Poison",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Chinchou",
+      "type": [
+        "Water",
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lanturn",
+      "type": [
+        "Water",
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Pichu",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Pichu",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Cleffa",
+      "type": [
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Cleffa",
+      "type": [
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Igglybuff",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Igglybuff",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Togepi",
+      "type": [
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Togepi",
+      "type": [
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Togetic",
+      "type": [
+        "Fairy",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Natu",
+      "type": [
+        "Psychic",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Xatu",
+      "type": [
+        "Psychic",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mareep",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Flaaffy",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ampharos",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bellossom",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Marill",
+      "type": [
+        "Water",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Azumarill",
+      "type": [
+        "Water",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Sudowoodo",
+      "type": [
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Politoed",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Hoppip",
+      "type": [
+        "Grass",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Skiploom",
+      "type": [
+        "Grass",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Jumpluff",
+      "type": [
+        "Grass",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Aipom",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Sunkern",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Sunflora",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Yanma",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Wooper",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Quagsire",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Espeon",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Umbreon",
+      "type": [
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Murkrow",
+      "type": [
+        "Dark",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Slowking",
+      "type": [
+        "Water",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Misdreavus",
+      "type": [
+        "Ghost"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Unown",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Unown",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Wobbuffet",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Girafarig",
+      "type": [
+        "Normal",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Pineco",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Forretress",
+      "type": [
+        "Bug",
+        "Steel"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Dunsparce",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gligar",
+      "type": [
+        "Ground",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Steelix",
+      "type": [
+        "Steel",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Snubbull",
+      "type": [
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Granbull",
+      "type": [
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Qwilfish",
+      "type": [
+        "Water",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Scizor",
+      "type": [
+        "Bug",
+        "Steel"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Shuckle",
+      "type": [
+        "Bug",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shuckle",
+      "type": [
+        "Bug",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Heracross",
+      "type": [
+        "Bug",
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Heracross",
+      "type": [
+        "Bug",
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Sneasel",
+      "type": [
+        "Dark",
+        "Ice"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Teddiursa",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ursaring",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Slugma",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Magcargo",
+      "type": [
+        "Fire",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Swinub",
+      "type": [
+        "Ice",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Piloswine",
+      "type": [
+        "Ice",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Corsola",
+      "type": [
+        "Water",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Remoraid",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Octillery",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Delibird",
+      "type": [
+        "Ice",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Delibird",
+      "type": [
+        "Ice",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mantine",
+      "type": [
+        "Water",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Skarmory",
+      "type": [
+        "Steel",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Skarmory",
+      "type": [
+        "Steel",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Houndour",
+      "type": [
+        "Dark",
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Houndoom",
+      "type": [
+        "Dark",
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kingdra",
+      "type": [
+        "Water",
+        "Dragon"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Phanpy",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Donphan",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Porygon2",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Stantler",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Smeargle",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Smeargle",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Tyrogue",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Tyrogue",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Hitmontop",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Smoochum",
+      "type": [
+        "Ice",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Smoochum",
+      "type": [
+        "Ice",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Elekid",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Elekid",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Magby",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Magby",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Miltank",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Miltank",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Blissey",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Raikou",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Raikou",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Entei",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Entei",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Suicune",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Suicune",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Larvitar",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Pupitar",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Tyranitar",
+      "type": [
+        "Rock",
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lugia",
+      "type": [
+        "Psychic",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lugia",
+      "type": [
+        "Psychic",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ho-Oh",
+      "type": [
+        "Fire",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Ho-Oh",
+      "type": [
+        "Fire",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Celebi",
+      "type": [
+        "Psychic",
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Celebi",
+      "type": [
+        "Psychic",
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Treecko",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Grovyle",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Sceptile",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Torchic",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Combusken",
+      "type": [
+        "Fire",
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Blaziken",
+      "type": [
+        "Fire",
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mudkip",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Marshtomp",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Swampert",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Poochyena",
+      "type": [
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mightyena",
+      "type": [
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Zigzagoon",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Linoone",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Wurmple",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Silcoon",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Beautifly",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Cascoon",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Dustox",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lotad",
+      "type": [
+        "Water",
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lombre",
+      "type": [
+        "Water",
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ludicolo",
+      "type": [
+        "Water",
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Seedot",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Nuzleaf",
+      "type": [
+        "Grass",
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Shiftry",
+      "type": [
+        "Grass",
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Taillow",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Swellow",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Wingull",
+      "type": [
+        "Water",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Pelipper",
+      "type": [
+        "Water",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ralts",
+      "type": [
+        "Psychic",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kirlia",
+      "type": [
+        "Psychic",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gardevoir",
+      "type": [
+        "Psychic",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Surskit",
+      "type": [
+        "Bug",
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Masquerain",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Shroomish",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Breloom",
+      "type": [
+        "Grass",
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Slakoth",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Vigoroth",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Slaking",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Nincada",
+      "type": [
+        "Bug",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ninjask",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Shedinja",
+      "type": [
+        "Bug",
+        "Ghost"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Whismur",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Loudred",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Exploud",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Makuhita",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Hariyama",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Azurill",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Azurill",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Nosepass",
+      "type": [
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Skitty",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Delcatty",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Sableye",
+      "type": [
+        "Dark",
+        "Ghost"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sableye",
+      "type": [
+        "Dark",
+        "Ghost"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mawile",
+      "type": [
+        "Steel",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mawile",
+      "type": [
+        "Steel",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Aron",
+      "type": [
+        "Steel",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lairon",
+      "type": [
+        "Steel",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Aggron",
+      "type": [
+        "Steel",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Meditite",
+      "type": [
+        "Fighting",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Medicham",
+      "type": [
+        "Fighting",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Electrike",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Manectric",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Plusle",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Plusle",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Minun",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Minun",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Volbeat",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Volbeat",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Illumise",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Illumise",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Roselia",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gulpin",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Swalot",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Carvanha",
+      "type": [
+        "Water",
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Sharpedo",
+      "type": [
+        "Water",
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Wailmer",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Wailord",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Numel",
+      "type": [
+        "Fire",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Camerupt",
+      "type": [
+        "Fire",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Torkoal",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Torkoal",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Spoink",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Grumpig",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Spinda",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Spinda",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Trapinch",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Vibrava",
+      "type": [
+        "Ground",
+        "Dragon"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Flygon",
+      "type": [
+        "Ground",
+        "Dragon"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Cacnea",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Cacturne",
+      "type": [
+        "Grass",
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Swablu",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Altaria",
+      "type": [
+        "Dragon",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Zangoose",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Zangoose",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Seviper",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Seviper",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lunatone",
+      "type": [
+        "Rock",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lunatone",
+      "type": [
+        "Rock",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Solrock",
+      "type": [
+        "Rock",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Solrock",
+      "type": [
+        "Rock",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Barboach",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Whiscash",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Corphish",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Crawdaunt",
+      "type": [
+        "Water",
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Baltoy",
+      "type": [
+        "Ground",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Claydol",
+      "type": [
+        "Ground",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lileep",
+      "type": [
+        "Rock",
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Cradily",
+      "type": [
+        "Rock",
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Anorith",
+      "type": [
+        "Rock",
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Armaldo",
+      "type": [
+        "Rock",
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Feebas",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Milotic",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Castform",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Castform",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kecleon",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kecleon",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Shuppet",
+      "type": [
+        "Ghost"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Banette",
+      "type": [
+        "Ghost"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Duskull",
+      "type": [
+        "Ghost"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Dusclops",
+      "type": [
+        "Ghost"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Tropius",
+      "type": [
+        "Grass",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Tropius",
+      "type": [
+        "Grass",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Chimecho",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Absol",
+      "type": [
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Absol",
+      "type": [
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Wynaut",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Wynaut",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Snorunt",
+      "type": [
+        "Ice"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Glalie",
+      "type": [
+        "Ice"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Spheal",
+      "type": [
+        "Ice",
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Sealeo",
+      "type": [
+        "Ice",
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Walrein",
+      "type": [
+        "Ice",
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Clamperl",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Huntail",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gorebyss",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Relicanth",
+      "type": [
+        "Water",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Relicanth",
+      "type": [
+        "Water",
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Luvdisc",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Luvdisc",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bagon",
+      "type": [
+        "Dragon"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Shelgon",
+      "type": [
+        "Dragon"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Salamence",
+      "type": [
+        "Dragon",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Beldum",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Metang",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Metagross",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Regirock",
+      "type": [
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Regirock",
+      "type": [
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Regice",
+      "type": [
+        "Ice"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Regice",
+      "type": [
+        "Ice"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Registeel",
+      "type": [
+        "Steel"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Registeel",
+      "type": [
+        "Steel"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Latias",
+      "type": [
+        "Dragon",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Latias",
+      "type": [
+        "Dragon",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Latios",
+      "type": [
+        "Dragon",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Latios",
+      "type": [
+        "Dragon",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kyogre",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kyogre",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Groudon",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Groudon",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Rayquaza",
+      "type": [
+        "Dragon",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Rayquaza",
+      "type": [
+        "Dragon",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Jirachi",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Jirachi",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Deoxys-Normal",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Deoxys-Normal",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Turtwig",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Grotle",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Torterra",
+      "type": [
+        "Grass",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Chimchar",
+      "type": [
+        "Fire"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Monferno",
+      "type": [
+        "Fire",
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Infernape",
+      "type": [
+        "Fire",
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Piplup",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Prinplup",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Empoleon",
+      "type": [
+        "Water",
+        "Steel"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Starly",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Staravia",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Staraptor",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bidoof",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bibarel",
+      "type": [
+        "Normal",
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kricketot",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Kricketune",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Shinx",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Luxio",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Luxray",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Budew",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Budew",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Roserade",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Cranidos",
+      "type": [
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Rampardos",
+      "type": [
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Shieldon",
+      "type": [
+        "Rock",
+        "Steel"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bastiodon",
+      "type": [
+        "Rock",
+        "Steel"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Burmy",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Wormadam-Plant",
+      "type": [
+        "Bug",
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mothim",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Combee",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Vespiquen",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Pachirisu",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Pachirisu",
+      "type": [
+        "Electric"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Buizel",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Floatzel",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Cherubi",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Cherrim",
+      "type": [
+        "Grass"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Shellos",
+      "type": [
+        "Water"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gastrodon",
+      "type": [
+        "Water",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Ambipom",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Drifloon",
+      "type": [
+        "Ghost",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Drifblim",
+      "type": [
+        "Ghost",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Buneary",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lopunny",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mismagius",
+      "type": [
+        "Ghost"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Honchkrow",
+      "type": [
+        "Dark",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Glameow",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Purugly",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Chingling",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Chingling",
+      "type": [
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Stunky",
+      "type": [
+        "Poison",
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Skuntank",
+      "type": [
+        "Poison",
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bronzor",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bronzong",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bonsly",
+      "type": [
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Bonsly",
+      "type": [
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Mime-Jr",
+      "type": [
+        "Psychic",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Mime-Jr",
+      "type": [
+        "Psychic",
+        "Fairy"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Happiny",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Happiny",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Chatot",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Chatot",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Spiritomb",
+      "type": [
+        "Ghost",
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Spiritomb",
+      "type": [
+        "Ghost",
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gible",
+      "type": [
+        "Dragon",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gabite",
+      "type": [
+        "Dragon",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Garchomp",
+      "type": [
+        "Dragon",
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Munchlax",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Munchlax",
+      "type": [
+        "Normal"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Riolu",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Riolu",
+      "type": [
+        "Fighting"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Lucario",
+      "type": [
+        "Fighting",
+        "Steel"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Lucario",
+      "type": [
+        "Fighting",
+        "Steel"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Hippopotas",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Hippowdon",
+      "type": [
+        "Ground"
+      ],
+      "level": 80,
+      "shiny": true
+    }
+  ]
+}

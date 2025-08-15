@@ -1,0 +1,177 @@
+{
+  "biome": "mountains",
+  "difficulty": "Hard",
+  "pokemon_pool": [
+    {
+      "pokemon": "Aggron",
+      "type": [
+        "Steel",
+        "Rock"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Feraligatr",
+      "type": [
+        "Water"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Blaziken",
+      "type": [
+        "Fire",
+        "Fighting"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Metagross",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Nidoqueen",
+      "type": [
+        "Poison",
+        "Ground"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Slaking",
+      "type": [
+        "Normal"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Charizard",
+      "type": [
+        "Fire",
+        "Flying"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Golem",
+      "type": [
+        "Rock",
+        "Ground"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Clefable",
+      "type": [
+        "Fairy"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Azumarill",
+      "type": [
+        "Water",
+        "Fairy"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Gorebyss",
+      "type": [
+        "Water"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Shedinja",
+      "type": [
+        "Bug",
+        "Ghost"
+      ],
+      "level": 60,
+      "shiny": false
+    },
+    {
+      "pokemon": "Jynx",
+      "type": [
+        "Ice",
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Rapidash",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Nidorina",
+      "type": [
+        "Poison"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Jigglypuff",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Arcanine",
+      "type": [
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Kricketot",
+      "type": [
+        "Bug"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Nidoran-F",
+      "type": [
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Bulbasaur",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 80,
+      "shiny": true
+    }
+  ]
+}

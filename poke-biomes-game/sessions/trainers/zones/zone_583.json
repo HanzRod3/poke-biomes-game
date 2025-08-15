@@ -1,0 +1,50 @@
+{
+  "biome": "city",
+  "difficulty": "Medium",
+  "zone": "Zone 583",
+  "timestamp": "2025-08-15T00:08:47.990Z",
+  "encounters": [
+    {
+      "pokemon": "Seaking",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Chimecho",
+      "type": [
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Omastar",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Porygon2",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Houndoom",
+      "type": [
+        "Dark",
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    }
+  ]
+}

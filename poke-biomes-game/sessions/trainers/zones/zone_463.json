@@ -1,0 +1,50 @@
+{
+  "biome": "forest",
+  "difficulty": "Easy",
+  "zone": "Zone 463",
+  "timestamp": "2025-08-15T04:58:31.621Z",
+  "encounters": [
+    {
+      "pokemon": "Bulbasaur",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Anorith",
+      "type": [
+        "Rock",
+        "Bug"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Bonsly",
+      "type": [
+        "Rock"
+      ],
+      "level": 80,
+      "shiny": false
+    },
+    {
+      "pokemon": "Donphan",
+      "type": [
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Vulpix",
+      "type": [
+        "Fire"
+      ],
+      "level": 22,
+      "shiny": false
+    }
+  ]
+}

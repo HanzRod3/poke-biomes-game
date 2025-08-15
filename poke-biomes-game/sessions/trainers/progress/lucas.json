@@ -1,0 +1,11 @@
+{
+  "username": "lucas",
+  "current_zone": "Zone 425",
+  "relocations_remaining": 2,
+  "stats": {
+    "encounters": 20,
+    "catches": 0,
+    "misses": 20
+  },
+  "captured": []
+}

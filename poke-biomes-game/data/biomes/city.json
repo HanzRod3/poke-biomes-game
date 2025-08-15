@@ -1,0 +1,175 @@
+{
+  "biome": "city",
+  "difficulty": "Medium",
+  "pokemon_pool": [
+    {
+      "pokemon": "Noctowl",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Octillery",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Omastar",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Chimecho",
+      "type": [
+        "Psychic"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Seaking",
+      "type": [
+        "Water"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Skiploom",
+      "type": [
+        "Grass",
+        "Flying"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Magcargo",
+      "type": [
+        "Fire",
+        "Rock"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Machoke",
+      "type": [
+        "Fighting"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Vigoroth",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Porygon2",
+      "type": [
+        "Normal"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Sandslash",
+      "type": [
+        "Ground"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Houndoom",
+      "type": [
+        "Dark",
+        "Fire"
+      ],
+      "level": 43,
+      "shiny": false
+    },
+    {
+      "pokemon": "Buneary",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Spheal",
+      "type": [
+        "Ice",
+        "Water"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Glameow",
+      "type": [
+        "Normal"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Meditite",
+      "type": [
+        "Fighting",
+        "Psychic"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Cranidos",
+      "type": [
+        "Rock"
+      ],
+      "level": 22,
+      "shiny": false
+    },
+    {
+      "pokemon": "Poochyena",
+      "type": [
+        "Dark"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Zapdos",
+      "type": [
+        "Electric",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    },
+    {
+      "pokemon": "Gyarados",
+      "type": [
+        "Water",
+        "Flying"
+      ],
+      "level": 80,
+      "shiny": true
+    }
+  ]
+}
